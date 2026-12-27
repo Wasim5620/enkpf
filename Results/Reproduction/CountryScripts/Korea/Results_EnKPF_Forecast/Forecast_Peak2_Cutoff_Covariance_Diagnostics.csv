@@ -1,0 +1,2 @@
+Experiment,CovarianceMethod,ObservationValues,ParameterCount,DegreesOfFreedom,ResidualSSE,VarianceScale,EffectiveRank,RegularizedDirections,ScaledConditionNumber,RegularizedConditionNumber
+Peak_Cutoff,unweighted_LSM_MiniFisher1_pinv,260,4,256,495001024.43396,1933597.75169516,4,0,1631.51155172925,766309787.574868

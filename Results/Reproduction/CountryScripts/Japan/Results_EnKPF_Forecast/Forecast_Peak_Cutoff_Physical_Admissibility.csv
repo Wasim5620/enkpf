@@ -1,0 +1,5 @@
+Method,Period,MemberTimePoints,NonfiniteMembers,NegativeCoordinateMembers,NegativeSfExact,NegativeSfBeyondRoundoff,MinimumSf,ProjectionCorrections
+EnKF,Train,11200,0,0,0,0,0,10318
+EnKPF,Train,11200,0,0,0,0,0,10417
+EnKF,Test,11000,0,0,0,0,0,0
+EnKPF,Test,11000,0,0,0,0,4312995.23579971,0
