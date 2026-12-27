@@ -1,0 +1,23 @@
+function settings = mv_settings(protocol)
+%MV_SETTINGS Full factorial residual controls, references, and ablations.
+settings = struct('ID',{},'Rule',{},'ResidualDivisor',{},'ESSFraction',{}, ...
+    'GammaGrid',{},'TargetESSFraction',{},'Description',{});
+for c=protocol.ResidualDivisors
+    for alpha=protocol.ESSFractions
+        add(sprintf('Residual_c%d_a%02d',c,round(100*alpha)), ...
+            'ResidualLegacy',c,alpha,'Legacy residual density with original uniform-underflow fallback');
+    end
+end
+add('EnKF_reference','EnKF',NaN,NaN,'Unmodified original constrained EnKF reference');
+add('Gaussian_likelihood_a50','GaussianLikelihood',NaN,.5, ...
+    'Post-analysis Gaussian observation likelihood, other empirical update controls unchanged');
+add('Residual_logstable_c9_a50','ResidualStable',9,.5, ...
+    'Additional underflow diagnostic; log-space normalization of the same residual score');
+add('Tempered_Frei_Kuensch','Tempered',NaN,.5, ...
+    'Constrained Gaussian-mixture analysis comparator in raw coordinates; Korea/Japan only');
+    function add(id,rule,c,alpha,description)
+        settings(end+1)=struct('ID',id,'Rule',rule,'ResidualDivisor',c, ...
+            'ESSFraction',alpha,'GammaGrid',protocol.TemperedGammaGrid, ...
+            'TargetESSFraction',protocol.TemperedTargetESSFraction,'Description',description);
+    end
+end
