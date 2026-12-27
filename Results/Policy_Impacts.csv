@@ -1,0 +1,10 @@
+Country,Scenario,BetaF_Change_Percent,Average_Peak_Reduction_Percent,Wave1_Reduction_Percent,Wave2_Reduction_Percent,Wave3_Reduction_Percent,Activation_Fraction,Wave1_Activation_Elapsed_Days,Wave1_Activation_Model_Time,Wave1_Activation_Date,Wave2_Activation_Elapsed_Days,Wave2_Activation_Model_Time,Wave2_Activation_Date,Wave3_Activation_Elapsed_Days,Wave3_Activation_Model_Time,Wave3_Activation_Date
+South Korea,Early Intervention,5,17.5816287856586,2.17281591534382,8.09502125099113,42.4770491906409,0.1,17.7,18.7,2020-03-04 16:48:00,9.2,10.2,2020-08-20 04:48:00,9.5,10.5,2020-11-20 12:00:00
+South Korea,Late Intervention,5,11.4478394192498,0,0,34.3435182577493,0.3,53.1,54.1,2020-04-09 02:24:00,27.6,28.6,2020-09-07 14:24:00,28.5,29.5,2020-12-09 12:00:00
+South Korea,No Change,0,0,0,0,0,NaN,NaN,Inf,,NaN,Inf,,NaN,Inf,
+Japan,Early Intervention,5,16.6383967095044,12.9547940767998,30.1387589500703,6.8216371016431,0.1,11,12,2020-03-21 00:00:00,11.5,12.5,2020-07-09 12:00:00,11.6,12.6,2020-11-01 14:24:00
+Japan,Late Intervention,5,3.9249645103272,4.22305306913119,4.56071769727154,2.99112276457886,0.3,33,34,2020-04-12 00:00:00,34.5,35.5,2020-08-01 12:00:00,34.8,35.8,2020-11-24 19:11:59
+Japan,No Change,0,0,0,0,0,NaN,NaN,Inf,,NaN,Inf,,NaN,Inf,
+Pakistan,Early Intervention,5,29.6691979490328,17.3380763855628,40.3013596584658,31.3681578030698,0.1,21,22,2020-04-07 00:00:00,14.5,15.5,2020-10-27 12:00:00,10.5,11.5,2021-03-17 12:00:00
+Pakistan,Late Intervention,5,4.59651323560246,4.31966551718225,4.78942207655616,4.68045211306897,0.3,63,64,2020-05-19 00:00:00,43.5,44.5,2020-11-25 12:00:00,31.5,32.5,2021-04-07 12:00:00
+Pakistan,No Change,0,0,0,0,0,NaN,NaN,Inf,,NaN,Inf,,NaN,Inf,
