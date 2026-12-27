@@ -1,0 +1,22 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "pandas": "3.0.1",
+  "n_samples": 3000,
+  "seed": 2026,
+  "design_status": "Reconstructed on 2026-10-25 from the original seed/config; original sample matrix was not saved. Bitwise identity with the historical design is unverified.",
+  "design_regenerates_in_this_runtime": true,
+  "input_sha256": {
+    "PRCC_Config.json": "6cfc68d5843184ecbbd2d2d8c28b98e91a6707d5fba843c754d24419f943f116",
+    "PRCC_Parameter_Bounds.csv": "a298d6ab8610b2cddb2cf9c5e2befd548d30c7b145749d1f445e9df38e7d453b",
+    "PRCC_Conditions.csv": "60ca4c4014a415cf664d7f5e2e2a1653811d2b4d61342e44f769cca03ca08187",
+    "LHS_Design_Reconstructed.csv": "587a119a0e7fd4a7369138f78bbdd87b69dcfe3b85a2dfa6ca65eb7e92a21f1d"
+  },
+  "source_sha256": {
+    "reproduce_prcc.py": "ff822078926fdbebff2ee0eef0bb527121646dd396b38a0c094c126df3892c8c",
+    "manuscript_sensitivity_original.py": "537650caaa15f4867c9bae676186534c69a31c14e40bc495a94de3247db1a8be"
+  },
+  "simulation_executed": true,
+  "maximum_coefficient_difference_from_historical": 5.551115123125783e-17
+}
