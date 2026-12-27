@@ -1,0 +1,24 @@
+{
+  "n_samples": 3000,
+  "seed": 2026,
+  "parameters": [
+    "beta",
+    "beta_f",
+    "mu_f",
+    "I_0"
+  ],
+  "lhs": "scipy.stats.qmc.LatinHypercube(d=4, rng=numpy.random.default_rng(2026)); default scramble=True,strength=1,optimization=None",
+  "bounds": "Pooled minima/maxima of saved EnKF/EnKPF trajectories; empirical ranges, not confidence limits",
+  "condition_aggregation": "Equal arithmetic mean across all nine terminal Q/N,R/N responses before PRCC",
+  "initialization": "Wave1 susceptible remainder; laterwaves preceding saved static PLE susceptible endpoint capped at N-I0-Q0-R0",
+  "solver": {
+    "method": "RK45",
+    "rtol": 2e-05,
+    "atol": 1e-07,
+    "max_step": 1.0,
+    "terminal_only": true,
+    "vectorized_samples_packed": true
+  },
+  "prcc": "Ranks; residual linear regressions on the other3 ranked inputs and intercept; partialcorrelation Student t df2995",
+  "historical_sample_design_status": "Original implementation did not export its sample matrix. New design is reconstructed from saved seed/config and version-recorded; exact historical identity is not asserted."
+}

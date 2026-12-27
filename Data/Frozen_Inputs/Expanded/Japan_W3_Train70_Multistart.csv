@@ -1,0 +1,18 @@
+CaseID,StartIndex,StartBeta,StartBetaF,StartMuF,StartI0,FittedBeta,FittedBetaF,FittedMuF,FittedI0,TrainingSSE,ScaledTrainingSSE,ExitFlag,Iterations,FunctionEvaluations,InvalidSimulationEvaluations,ElapsedSeconds,TerminationMessage,ErrorIdentifier
+Japan_W3_Train70,1,0.1,0.1,0.01,20,0.272728195789451,1.00258473509775e-07,1.99999997899429,4718.47019146849,887908659.306319,0.0880351043661881,3,45,230,0,0.5524595,"Local minimum possible.
+
+lsqnonlin stopped because the final change in the sum of squares relative to 
+its initial value is less than the value of the function tolerance.
+
+<stopping criteria details>
+
+Optimization stopped because the relative sum of squares (r) is changing
+by less than options.FunctionTolerance = 1.000000e-07.",
+Japan_W3_Train70,2,0.3,0.3,0.1,100,0.274934826312061,0.0163679915962299,1.99372839865911,4722.27958151017,888065677.143208,0.0880506725009427,0,80,405,0,0.975248,"Solver stopped prematurely.
+
+lsqnonlin stopped because it exceeded the function evaluation limit,
+options.MaxFunctionEvaluations = 4.000000e+02.",
+Japan_W3_Train70,3,0.8,0.1,0.1,1000,1.65977654656516,0.67413962026385,0.783683795160239,1504.93170675049,628304812.338322,0.0622956867784077,0,80,405,0,4.4580925,"Solver stopped prematurely.
+
+lsqnonlin stopped because it exceeded the function evaluation limit,
+options.MaxFunctionEvaluations = 4.000000e+02.",

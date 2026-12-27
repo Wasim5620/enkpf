@@ -1,0 +1,13 @@
+CaseID,StartIndex,StartBeta,StartBetaF,StartMuF,StartI0,FittedBeta,FittedBetaF,FittedMuF,FittedI0,TrainingSSE,ScaledTrainingSSE,ExitFlag,Iterations,FunctionEvaluations,InvalidSimulationEvaluations,ElapsedSeconds,TerminationMessage,ErrorIdentifier
+Korea_W3_Train70,1,0.1,0.1,0.01,20,0.609755886425509,0.958621440343091,1.7486004111778,706.400438250785,1321300215.10439,1.78680871976832,0,80,405,0,1.712093,"Solver stopped prematurely.
+
+lsqnonlin stopped because it exceeded the function evaluation limit,
+options.MaxFunctionEvaluations = 4.000000e+02.",
+Korea_W3_Train70,2,0.3,0.3,0.1,100,1.43377435425532,0.12828016215063,0.136950299679998,192.391260693684,964773522.988831,1.30467377797395,0,80,405,0,1.1904479,"Solver stopped prematurely.
+
+lsqnonlin stopped because it exceeded the function evaluation limit,
+options.MaxFunctionEvaluations = 4.000000e+02.",
+Korea_W3_Train70,3,0.8,0.1,0.1,1000,1.79604745080464,0.0313149078251409,0.0189825686332991,102.456455452966,958276971.052078,1.29588841979697,0,80,405,0,0.8828207,"Solver stopped prematurely.
+
+lsqnonlin stopped because it exceeded the function evaluation limit,
+options.MaxFunctionEvaluations = 4.000000e+02.",

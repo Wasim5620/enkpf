@@ -1,0 +1,28 @@
+CaseID,StartIndex,StartBeta,StartBetaF,StartMuF,StartI0,FittedBeta,FittedBetaF,FittedMuF,FittedI0,TrainingSSE,ScaledTrainingSSE,ExitFlag,Iterations,FunctionEvaluations,InvalidSimulationEvaluations,ElapsedSeconds,TerminationMessage,ErrorIdentifier
+Korea_W1_Train70,1,0.1,0.1,0.01,20,0.457603971378057,0.0944839164293208,0.121874373364687,67.5008049671997,489648936.92236,14.4207976001876,3,20,105,0,1.5985894,Local minimum possible.
+
+lsqnonlin stopped because the final change in the sum of squares relative to 
+its initial value is less than the value of the function tolerance.
+
+<stopping criteria details>
+
+Optimization stopped because the relative sum of squares (r) is changing
+by less than options.FunctionTolerance = 1.000000e-07.,
+Korea_W1_Train70,2,0.3,0.3,0.1,100,0.457654967503095,0.0945086153538777,0.121887741875976,67.4180093032382,489648933.019848,14.4207974852535,3,14,75,0,0.379504,Local minimum possible.
+
+lsqnonlin stopped because the final change in the sum of squares relative to 
+its initial value is less than the value of the function tolerance.
+
+<stopping criteria details>
+
+Optimization stopped because the relative sum of squares (r) is changing
+by less than options.FunctionTolerance = 1.000000e-07.,
+Korea_W1_Train70,3,0.8,0.1,0.1,1000,0.457611153703494,0.0944871617703401,0.121875709425258,67.4893582996226,489648933.674724,14.4207975045405,3,15,80,0,0.5032382,Local minimum possible.
+
+lsqnonlin stopped because the final change in the sum of squares relative to 
+its initial value is less than the value of the function tolerance.
+
+<stopping criteria details>
+
+Optimization stopped because the relative sum of squares (r) is changing
+by less than options.FunctionTolerance = 1.000000e-07.,

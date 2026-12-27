@@ -1,0 +1,45 @@
+{
+  "ID": "Train70_ThreeStart_LogLSM_20261102",
+  "CutoffRule": "floor(0.70*T)",
+  "Starts": [
+    [
+      0.1,
+      0.1,
+      0.01,
+      20
+    ],
+    [
+      0.3,
+      0.3,
+      0.1,
+      100
+    ],
+    [
+      0.8,
+      0.1,
+      0.1,
+      1000
+    ]
+  ],
+  "LowerBounds": [
+    1E-6,
+    1E-7,
+    1E-7,
+    1
+  ],
+  "UpperRateBounds": [
+    3,
+    2,
+    2
+  ],
+  "I0UpperRule": "min(0.01*N,1e6)",
+  "MaxFunctionEvaluations": 400,
+  "MaxIterations": 200,
+  "ResidualScale": "One common scalar max(sqrt(mean(z_train(:).^2)),1); unweighted joint LSM optimum unchanged",
+  "SelectionRule": "Lowest finite training SSE among every termination; all convergence flags retained",
+  "RelativeTolerance": 1E-7,
+  "AbsoluteTolerance": 1E-9,
+  "ProcessCovariance": "diag(var(projected training static trajectory,0,1)) + diag(max(diag(Q)*1e-4,1e-6))",
+  "CurrentWaveFullDataUse": "Only observations/dates/schema; full-data fit arrays are never passed into the initializer",
+  "LaterWaveS0": "Frozen archived preceding-wave residual-filter susceptible mean, capped by N-Q0-R0-I0; common to all methods"
+}
