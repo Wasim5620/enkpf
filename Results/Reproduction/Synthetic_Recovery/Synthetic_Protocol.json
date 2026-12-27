@@ -1,0 +1,53 @@
+{
+  "Protocol": "AMM_internal_retrospective_validation_20261020_v1",
+  "SourceProtocol": "Data/Protocols/AMM_Validation_protocol.json",
+  "DateTimeUTC": "04-Nov-2026 06:36:24",
+  "Implementation": "MATLAB shared modeleq; bounded log-parameter Poisson-deviance lsqnonlin",
+  "Lower": [
+    0.0001,
+    1e-06,
+    1e-06,
+    1
+  ],
+  "Upper": [
+    3,
+    2,
+    2,
+    999900
+  ],
+  "Starts": [
+    [
+      0.5,
+      0.1,
+      0.1,
+      100
+    ],
+    [
+      0.5113276236306528,
+      0.0012814579116083428,
+      4.7562348631093656e-05,
+      1.160969102689565
+    ],
+    [
+      0.00024972624395105735,
+      1.4084019416176967,
+      0.1746234271980167,
+      2819.8660464805685
+    ],
+    [
+      0.0059793881447788,
+      2.3937302240317685e-05,
+      0.0004599821828327346,
+      23112.037033072935
+    ]
+  ],
+  "InitialObservation": "Exact Q0/R0; excluded from likelihood",
+  "GenerativeAssumption": "Independent Poisson counts after day zero, idealized model-correct data",
+  "ReplicateSeedRule": "protocol.seeds(replicate) + 10000*truthID; identical observations for both fitting targets",
+  "ProfileGrid": "15 fixed log-spaced bound points plus estimated expected-data MLE anchor; five nuisance starts including fitted reference",
+  "Profiles": "Expected-data likelihood profiles; only qualitative closed/open/grid-bracket diagnostics",
+  "Threshold": 3.841,
+  "MaximumWorkers": 4,
+  "ODE_RelTol": 1e-08,
+  "ODE_AbsTol": 1e-09
+}
